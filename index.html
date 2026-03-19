@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimmos Personalizados | Presentes que Emocionam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --mimmos-mint: #7cd2d7;
+            --mimmos-pink: #f06292;
+            --dark-text: #2d3436;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            color: var(--dark-text);
+        }
+        h1, h2, .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-mint-soft {
+            background-color: #f0f9fa;
+        }
+        .text-mint {
+            color: #4fb9bf;
+        }
+        .btn-primary {
+            background-color: #4fb9bf;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #3a8e93;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(79, 185, 191, 0.3);
+        }
+        .product-card:hover img {
+            transform: scale(1.08);
+        }
+        .floating-wa {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BARRA DE AVISO (GATILHO DE URGÊNCIA) -->
+    <div class="bg-mint-soft py-2 text-center text-xs font-semibold text-cyan-800 border-b border-cyan-100">
+        <i class="fas fa-percentage mr-2"></i> 10% OFF para pagamentos via PIX hoje! Aproveite a produção prioritária.
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <img src="https://mimmospersonalizados.com.br/wp-content/uploads/2024/12/cropped-mimos-personalizados-logo-2.png" alt="Mimmos Logo" class="h-12" onerror="this.src='https://via.placeholder.com/150x50?text=Mimmos+Logo'">
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#produtos" class="hover:text-cyan-600 transition">Categorias</a>
+                    <a href="#como-funciona" class="hover:text-cyan-600 transition">Como Pedir</a>
+                    <a href="#depoimentos" class="hover:text-cyan-600 transition">Clientes</a>
+                </div>
+                <a href="https://wa.me/5538991053883" class="btn-primary text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg">
+                    Falar com Consultora
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (AIDA: ATENÇÃO) -->
+    <section class="relative bg-mint-soft pt-16 pb-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="flex-1 text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-cyan-100 text-cyan-700 text-[10px] font-bold uppercase tracking-widest mb-6 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-cyan-500 animate-ping"></span> Item Exclusivo
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        Não é apenas um presente. É uma <span class="text-mint">emoção eternizada.</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-10 max-w-xl">
+                        Na Mimmos, transformamos fotos e ideias em memórias táteis. Seja para um evento corporativo ou um mimo especial, cuidamos de cada detalhe como se fosse para nós mesmos.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 items-center justify-center md:justify-start">
+                        <a href="https://wa.me/5538991053883" class="btn-primary text-white px-10 py-5 rounded-2xl text-lg font-extrabold flex items-center gap-3">
+                            <i class="fab fa-whatsapp text-2xl"></i> Personalizar meu Mimo
+                        </a>
+                        <p class="text-sm text-gray-400 font-medium italic">Edição Limitada para 2024</p>
+                    </div>
+                </div>
+                <div class="flex-1 relative">
+                    <div class="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white">
+                        <img src="https://i0.wp.com/mimmospersonalizados.com.br/wp-content/uploads/2025/01/1000167021-scaled.jpg?fit=1920%2C2560&ssl=1" alt="Agenda Personalizada Mimmos" class="w-full h-[450px] object-cover">
+                    </div>
+                    <!-- Elementos Flutuantes -->
+                    <div class="absolute -top-10 -right-10 bg-white p-4 rounded-2xl shadow-xl hidden lg:block animate-bounce">
+                        <p class="text-xs font-bold text-gray-400">Entrega rápida para:</p>
+                        <p class="text-sm font-bold text-cyan-600">Todo o Brasil 🇧🇷</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS (AIDA: INTERESSE) -->
+    <section class="py-16 bg-white border-b border-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="group">
+                    <div class="w-16 h-16 bg-cyan-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-cyan-500 transition-colors">
+                        <i class="fas fa-fingerprint text-cyan-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">100% Autoral</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Você não encontrará nada igual em lojas comuns. Cada peça carrega a identidade de quem presenteia.</p>
+                </div>
+                <div class="group">
+                    <div class="w-16 h-16 bg-cyan-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-cyan-500 transition-colors">
+                        <i class="fas fa-magic text-cyan-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Consultoria de Arte</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Não tem a arte pronta? Nossas designers criam para você sem custo adicional após o fechamento.</p>
+                </div>
+                <div class="group">
+                    <div class="w-16 h-16 bg-cyan-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-cyan-500 transition-colors">
+                        <i class="fas fa-box-open text-cyan-600 text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Embalagem que Encanta</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">O presente começa pela caixa. Nossos produtos são enviados prontos para surpreender.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUTOS DESTAQUE (AIDA: DESEJO) -->
+    <section id="produtos" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="text-left">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Escolha sua Base de Criação</h2>
+                    <p class="text-gray-500">Mais de 250 opções prontas para receber sua ideia.</p>
+                </div>
+                <a href="https://wa.me/5538991053883" class="text-cyan-600 font-bold flex items-center gap-2 hover:underline">
+                    Ver catálogo completo <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Agenda -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 product-card group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://i0.wp.com/mimmospersonalizados.com.br/wp-content/uploads/2025/01/1000167021-scaled.jpg?fit=1920%2C2560&ssl=1" alt="Agenda 2025" class="w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-cyan-500 uppercase tracking-widest mb-1 block">Escolar & Planejamento</span>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">Agendas 2024/2025</h4>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400 line-through text-xs">R$ 55,00</span>
+                            <span class="text-cyan-600 font-extrabold">A partir de R$ 45,00</span>
+                        </div>
+                        <a href="https://wa.me/5538991053883" class="mt-4 block text-center w-full py-3 bg-gray-900 text-white rounded-xl text-sm font-bold hover:bg-cyan-600 transition">Personalizar</a>
+                    </div>
+                </div>
+
+                <!-- Azulejo -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 product-card group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://i0.wp.com/mimmospersonalizados.com.br/wp-content/uploads/2025/05/img_5724.jpeg?fit=1080%2C1080&ssl=1" alt="Azulejo Decorativo" class="w-full h-full object-cover transition-transform duration-700">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-cyan-500 uppercase tracking-widest mb-1 block">Decoração Afetiva</span>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">Azulejos Porta-Retrato</h4>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400 text-xs">Com Suporte</span>
+                            <span class="text-cyan-600 font-extrabold">R$ 25,00</span>
+                        </div>
+                        <a href="https://wa.me/5538991053883" class="mt-4 block text-center w-full py-3 bg-gray-900 text-white rounded-xl text-sm font-bold hover:bg-cyan-600 transition">Eu Quero</a>
+                    </div>
+                </div>
+
+                <!-- Balão Bubble -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 product-card group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://i0.wp.com/mimmospersonalizados.com.br/wp-content/uploads/2024/12/img_8011.jpeg?fit=1161%2C1450&ssl=1" alt="Balão Personalizado" class="w-full h-full object-cover transition-transform duration-700">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-cyan-500 uppercase tracking-widest mb-1 block">Festas & Eventos</span>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">Balão Bubble Confete</h4>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400 text-xs">Durabilidade Premium</span>
+                            <span class="text-cyan-600 font-extrabold">R$ 70,00</span>
+                        </div>
+                        <a href="https://wa.me/5538991053883" class="mt-4 block text-center w-full py-3 bg-gray-900 text-white rounded-xl text-sm font-bold hover:bg-cyan-600 transition">Fazer para Festa</a>
+                    </div>
+                </div>
+
+                <!-- Almofada -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 product-card group">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://i0.wp.com/mimmospersonalizados.com.br/wp-content/uploads/2025/03/img_3917-1.jpeg?fit=1280%2C1280&ssl=1" alt="Almofada Personalizada" class="w-full h-full object-cover transition-transform duration-700">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-cyan-500 uppercase tracking-widest mb-1 block">Conforto & Carinho</span>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">Almofadas com Foto</h4>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400 text-xs">40x40cm</span>
+                            <span class="text-cyan-600 font-extrabold">R$ 79,90</span>
+                        </div>
+                        <a href="https://wa.me/5538991053883" class="mt-4 block text-center w-full py-3 bg-gray-900 text-white rounded-xl text-sm font-bold hover:bg-cyan-600 transition">Ver Opções</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA (AIDA: INTERESSE) -->
+    <section id="como-funciona" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 italic">Do seu pensamento para a vida real</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Um processo humanizado para garantir que o resultado final seja exatamente como você sonhou.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="p-10 rounded-[2.5rem] bg-mint-soft relative border border-cyan-100/50">
+                    <span class="absolute top-6 right-8 text-6xl font-black text-cyan-200/40">01</span>
+                    <h4 class="font-bold text-xl mb-4 text-cyan-900">Escolha</h4>
+                    <p class="text-sm text-cyan-800/70">Defina o produto base no nosso catálogo.</p>
+                </div>
+                <div class="p-10 rounded-[2.5rem] bg-gray-50 relative border border-gray-100">
+                    <span class="absolute top-6 right-8 text-6xl font-black text-gray-200/40">02</span>
+                    <h4 class="font-bold text-xl mb-4">Briefing</h4>
+                    <p class="text-sm text-gray-500">Mande a foto ou tema pelo WhatsApp. Nós guiamos você.</p>
+                </div>
+                <div class="p-10 rounded-[2.5rem] bg-gray-50 relative border border-gray-100">
+                    <span class="absolute top-6 right-8 text-6xl font-black text-gray-200/40">03</span>
+                    <h4 class="font-bold text-xl mb-4">Aprovação</h4>
+                    <p class="text-sm text-gray-500">Enviamos a arte digital. Só produzimos com o seu OK.</p>
+                </div>
+                <div class="p-10 rounded-[2.5rem] bg-gray-50 relative border border-gray-100">
+                    <span class="absolute top-6 right-8 text-6xl font-black text-gray-200/40">04</span>
+                    <h4 class="font-bold text-xl mb-4">Entrega</h4>
+                    <p class="text-sm text-gray-500">Embalamos com carinho e despachamos via transportadora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROVA SOCIAL (AIDA: DESEJO) -->
+    <section id="depoimentos" class="py-24 bg-gray-950 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">Quem ganha, <span class="text-mint">nunca esquece</span>.</h2>
+                <div class="flex justify-center gap-1 text-yellow-500 mb-2">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-400 text-sm">Mais de 5.000 mimos entregues em todo o Brasil</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-8 rounded-3xl border border-gray-800">
+                    <p class="text-gray-300 italic mb-6 leading-relaxed">"O azulejo porta-retrato foi o presente de aniversário de casamento mais emocionante que já dei. A qualidade da impressão na cerâmica é impecável!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-mint rounded-full flex items-center justify-center font-bold text-black">JS</div>
+                        <div>
+                            <p class="font-bold text-sm">Juliana Souza</p>
+                            <p class="text-[10px] text-gray-500">Cliente desde 2021</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-3xl border border-gray-800">
+                    <p class="text-gray-300 italic mb-6 leading-relaxed">"As agendas escolares para os professores da minha escola ficaram lindas. O atendimento pelo WhatsApp é muito ágil e atencioso."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-mint rounded-full flex items-center justify-center font-bold text-black">PR</div>
+                        <div>
+                            <p class="font-bold text-sm">Paulo Ricardo</p>
+                            <p class="text-[10px] text-gray-500">Diretor Escolar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-3xl border border-gray-800">
+                    <p class="text-gray-300 italic mb-6 leading-relaxed">"Fiz as balas personalizadas para minha loja e os clientes amaram o detalhe. É um marketing que funciona e o preço é ótimo."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-mint rounded-full flex items-center justify-center font-bold text-black">LC</div>
+                        <div>
+                            <p class="font-bold text-sm">Lúcia Cavalcante</p>
+                            <p class="text-[10px] text-gray-500">Lojista</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorativos -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-cyan-900/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-cyan-900/20 rounded-full blur-3xl"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Principais Dúvidas</h2>
+            <div class="space-y-4">
+                <details class="group bg-gray-50 p-6 rounded-2xl cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-gray-800 list-none">
+                        Qual a quantidade mínima para brindes?
+                        <span class="text-cyan-500 text-2xl group-open:rotate-45 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-500 text-sm">Depende do item. Para agendas e azulejos, fazemos a partir de 1 unidade. Para balas e brindes pequenos, as quantidades começam em 50 ou 100 unidades.</p>
+                </details>
+                <details class="group bg-gray-50 p-6 rounded-2xl cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-gray-800 list-none">
+                        Vocês entregam em todo o Brasil?
+                        <span class="text-cyan-500 text-2xl group-open:rotate-45 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-500 text-sm">Sim! Enviamos via transportadora ou Correios para qualquer estado, com rastreio total do seu pedido.</p>
+                </details>
+                <details class="group bg-gray-50 p-6 rounded-2xl cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-gray-800 list-none">
+                        Consigo colocar o logo da minha empresa?
+                        <span class="text-cyan-500 text-2xl group-open:rotate-45 transition">+</span>
+                    </summary>
+                    <p class="mt-4 text-gray-500 text-sm">Com certeza. Basta enviar o arquivo em alta resolução (PDF, PNG ou Vetor) e nós ajustamos no produto escolhido.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA (AIDA: AÇÃO) -->
+    <section class="py-24 bg-mint-soft text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8">O próximo momento especial <br> está chegando. <span class="text-cyan-600">Prepare-se!</span></h2>
+            <p class="text-lg text-gray-600 mb-12">Não deixe para a última hora. Garanta a produção da sua arte hoje mesmo e receba com tranquilidade.</p>
+            <a href="https://wa.me/5538991053883" class="btn-primary text-white px-12 py-6 rounded-3xl text-2xl font-black shadow-2xl inline-flex items-center gap-4">
+                <i class="fab fa-whatsapp text-3xl"></i> QUERO MEU PERSONALIZADO
+            </a>
+            <p class="mt-6 text-sm text-gray-400 font-bold uppercase tracking-widest">Atendimento Humano em Minutos</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-gray-800 pb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <img src="https://mimmospersonalizados.com.br/wp-content/uploads/2024/12/cropped-mimos-personalizados-logo-2.png" alt="Mimmos Logo" class="h-16 mb-6">
+                    <p class="text-gray-400 text-sm leading-relaxed">Eternizando momentos e criando mimos que tocam o coração. Qualidade premium em cada detalhe.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6 text-mint">Produtos</h5>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-white">Agendas e Planners</a></li>
+                        <li><a href="#" class="hover:text-white">Azulejos com Foto</a></li>
+                        <li><a href="#" class="hover:text-white">Balões Personalizados</a></li>
+                        <li><a href="#" class="hover:text-white">Brindes Corporativos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6 text-mint">Mimmos</h5>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-white">Nossa História</a></li>
+                        <li><a href="#" class="hover:text-white">Prazos e Entregas</a></li>
+                        <li><a href="#" class="hover:text-white">Políticas de Troca</a></li>
+                        <li><a href="#" class="hover:text-white">Seja um Parceiro</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6 text-mint">Contato</h5>
+                    <div class="space-y-4 text-gray-500 text-sm">
+                        <p><i class="fab fa-whatsapp text-mint mr-2"></i> (38) 99105-3883</p>
+                        <p><i class="fas fa-envelope text-mint mr-2"></i> contato@mimmospersonalizados.com.br</p>
+                        <div class="flex gap-4 pt-4">
+                            <a href="https://instagram.com/mimmospersonalizados" class="text-2xl hover:text-pink-500 transition"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-2xl hover:text-blue-500 transition"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-10 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-gray-600 font-bold uppercase tracking-widest">
+                <p>© 2024 Mimmos Personalizados - CNPJ: 00.000.000/0001-00</p>
+                <p>Criado por Soluções Web Pro</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WA -->
+    <a href="https://wa.me/5538991053883" class="floating-wa w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        // Animação Simples de Scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
